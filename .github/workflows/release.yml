@@ -18,7 +18,7 @@ jobs:
         run: |
           set -eu
           cd releases
-          base64 -d MyPenguin-2.0.21.zip.b64 > MyPenguin-2.0.21-Android.zip
-          unzip -p MyPenguin-2.0.21-Android.zip MyPenguin-2.0.21.apk > MyPenguin-2.0.21.apk
-          echo 'ecc5d6d1598a48787ad9135f277b3cc81255cc2ae5809074562e7e369620ede4  MyPenguin-2.0.21.apk' | sha256sum --check
-          gh release create v2.0.21 MyPenguin-2.0.21.apk MyPenguin-2.0.21-Android.zip --target "$GITHUB_SHA" --title 'MyPenguin 2.0.21 · Android' --notes 'ตรวจรุ่นและดาวน์โหลดอัปเดตจาก GitHub Releases ตรวจสอบลายเซ็นก่อนติดตั้ง สำรองข้อมูลแล้วติดตั้ง APK ทับรุ่นเดิมได้'
+          base64 -d MyPenguin-2.0.22.zip.b64 > MyPenguin-2.0.22-Android.zip
+          unzip -p MyPenguin-2.0.22-Android.zip MyPenguin-2.0.22.apk > MyPenguin-2.0.22.apk
+          echo '066c879de2499124fb36755ecc76989b398547f527232257d7f0e2c9613154e6  MyPenguin-2.0.22.apk' | sha256sum --check
+          gh release create v2.0.22 MyPenguin-2.0.22.apk MyPenguin-2.0.22-Android.zip --target "$GITHUB_SHA" --title 'MyPenguin 2.0.22 · Android' --notes 'เพิ่มขนม ไอติมแมกโนเลีย และฐานค้นหา USDA 8,790 รายการ พร้อมค้นชื่อหรือเลขบาร์โค้ดผ่าน Open Food Facts ตรวจขนาดและค่าประมาณกับฉลากก่อนบันทึก'
